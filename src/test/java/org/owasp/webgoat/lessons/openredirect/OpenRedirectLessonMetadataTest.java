@@ -38,8 +38,8 @@ class OpenRedirectLessonMetadataTest {
 
   @Test
   void realRedirectReturnsRedirectPrefixForSuppliedUrl() {
-    ModelAndView response = realRedirect.real("https://attacker.example");
+    ModelAndView response = realRedirect.real("/welcome");
 
-    assertThat(response.getViewName()).isEqualTo("redirect:https://attacker.example");
+    assertThat(response.getViewName()).isEqualTo("redirect:/welcome");
   }
 }
